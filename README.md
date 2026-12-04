@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 -->
 
 
-#🎯 About Me: 
+🎯 About Me: 
 <br>I’m Ankita Singh, a Computer Science Student passionate about building scalable web applications and exploring the power of Full Stack Web Applications mostly Front-end.<br><br>💻 Tech Stack: React.js, Angular.js, Vue.js, JavaScript, <br>🤖 Focus Areas: Full-Stack Development, mostly Front-end <br>🧠 Problem Solving: Practicing Data Structures and Algorithms on LeetCode<br>🚀 Projects: Building full-stack and AI-powered applications<br>📚 Learning: Advanced Full-Stack, System Design, DSA, Frontend and Backend<br>📫 Contact: rajputana9305singh@gmail.com<br><br>
 
 
